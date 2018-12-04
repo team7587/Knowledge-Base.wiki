@@ -45,3 +45,11 @@ The only way to learn effectively (and quickly) is to get your hands (dirty) on 
 
 And as you move further along into coding, always keep the API documentation handy:
 [FRC Java WPILib API Documentation](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+
+**RobotBuilder**<br>
+WPILib offers this tool for those new to robotics programming to get started quickly. The tool is essentially a code generator, it has its own interface, relatively easy to learn. Read the chapter [RobotBuilder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder) and follow the steps along to create your baseline code, then generate the Java project which can be imported into Eclipse.
+
+**Note** This tool is <u>not</u> meant for replacing your IDE, which is where you should work on your code. It only creates a skeleton. You must add your own code afterwards in order to create a fully functional robot program.
+
+
+
