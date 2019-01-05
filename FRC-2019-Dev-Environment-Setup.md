@@ -12,15 +12,14 @@ Following is a summary of the steps to follow:
 
 3. The installer will initially have the two checkboxes "Visual Studio Code" and "Visual Studio Code Extensions" disabled (see below). You need to click "Select/Download VS Code" button to download it first. The downloaded file is **OfflineVsCodeFiles-1.30.1.zip** and will be placed in the same folder as the installer. Leave it there and don't open it.
 
-![WPILib Installer Initial](https://raw.githubusercontent.com/team7587/FRC2019/master/resources/img/wpilib-install-start.PNG)
+![WPILib Installer VSCode](https://raw.githubusercontent.com/team7587/FRC2019/master/resources/img/wpilib-install-vscode.PNG)
 
-4. Go back to WPILib Installer and check the two Visual Studio Code checkboxes, and click "Execute Install" to start the full installation process. You'll get a prompt confirming the installation is completed, and see below 3 icons placed on the desktop.
+4. Back on WPILib Installer, check the two "Visual Studio Code..." checkboxes, and click "Execute Install" to start the full installation process. After a while you'll get a prompt confirming the installation is completed, and see below 3 icons placed on the desktop.
 
 ![WPILib Installer Done](https://s3.amazonaws.com/screensteps_live/image_assets/assets/002/027/165/original/908ac47e-8564-4119-988c-39fb30fe7389.png)
 
 ![WPILib Installer Icons](https://raw.githubusercontent.com/team7587/FRC2019/master/resources/img/wpilib-install-done.PNG)
 
-5. Launch FRC VS Code 2019, type **Ctrl+Shift+P**; on the command pallet type in "WPILIb" and you should see a list of WPILib commands show up. This confirms that the installation is successful.
+5. Double-click the icon "FRC VS Code 2019" to launch the IDE, type **Ctrl+Shift+P**. A command pallet shows up on the top, type in "WPILIb" and you should see a list of WPILib commands show up. This confirms that the installation is successful.
 
-Note that all the files installed by the installer are placed the folder **C:\Users\Public\frc2019**.
-
+**Note** that all the files installed by the installer are placed the folder **C:\Users\Public\frc2019**.
