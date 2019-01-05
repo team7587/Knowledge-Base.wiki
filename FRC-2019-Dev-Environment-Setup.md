@@ -14,9 +14,13 @@ Following is a summary of the steps to follow:
 
 ![WPILib Installer Initial](https://raw.githubusercontent.com/team7587/FRC2019/master/resources/img/wpilib-install-start.PNG)
 
-4. Go back to WPILib Installer and check the two Visual Studio Code checkboxes.
+4. Go back to WPILib Installer and check the two Visual Studio Code checkboxes, and click "Execute Install" to start the full installation process. You'll get a prompt confirming the installation is completed, and see below 3 icons placed on the desktop.
 
-5. Click "Execute Install". After it's done, you'll see below three icons placed on the desktop.
+![WPILib Installer Done](https://s3.amazonaws.com/screensteps_live/image_assets/assets/002/027/165/original/908ac47e-8564-4119-988c-39fb30fe7389.png)
 
-6. Launch FRC VS Code 2019, type Ctrl+Shift+P, on the command pallet type "WPILIb" and you should see a list of WPILib commands show up.
+![WPILib Installer Icons](https://raw.githubusercontent.com/team7587/FRC2019/master/resources/img/wpilib-install-done.PNG)
+
+5. Launch FRC VS Code 2019, type **Ctrl+Shift+P**; on the command pallet type in "WPILIb" and you should see a list of WPILib commands show up. This confirms that the installation is successful.
+
+Note that all the files installed by the installer are placed the folder **C:\Users\Public\frc2019**.
 
