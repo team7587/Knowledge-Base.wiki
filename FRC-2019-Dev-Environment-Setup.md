@@ -1,4 +1,4 @@
-WPI has deprecated Eclipse and started pushing Visual Studio Code as the standard IDE. WPILib site updated the instruction on following page:
+WPI has deprecated Eclipse and started pushing **Visual Studio Code** as the new standard IDE. WPILib site updated the instruction on following page:
 
 [https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/999999-installing-c-and-java-development-tools-for-frc](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/999999-installing-c-and-java-development-tools-for-frc)
 
@@ -10,7 +10,9 @@ Following is a summary of the steps to follow:
 
 2. The downloaded zip file contains only a single file with same name but .exe file extension, extract it to a the same folder, double-click it to start the installation. To extract the file, right-click it and choose 'Extract All'.
 
-3. The installer will initially have the two checkboxes "Visual Studio Code" and "Visual Studio Code Extensions" disabled (see below). You need to click "Select/Download VS Code" button to download it first. The downloaded file is OfflineVsCodeFiles-1.30.1.zip and will be placed in the same folder as the installer. Leave it there and don't open it.
+3. The installer will initially have the two checkboxes "Visual Studio Code" and "Visual Studio Code Extensions" disabled (see below). You need to click "Select/Download VS Code" button to download it first. The downloaded file is **OfflineVsCodeFiles-1.30.1.zip** and will be placed in the same folder as the installer. Leave it there and don't open it.
+
+![WPILib Installer Initial](https://raw.githubusercontent.com/team7587/FRC2019/master/resources/img/wpilib-install-start.PNG)
 
 4. Go back to WPILib Installer and check the two Visual Studio Code checkboxes.
 
