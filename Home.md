@@ -1,1 +1,1 @@
-Welcome to the FRC2019 wiki!
+This Wiki site hosts technical documents of Team7587.
