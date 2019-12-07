@@ -8,7 +8,7 @@ Meanwhile we need to move on to learn PID loops. PID can be used in drive train 
 
 2. Set up software: https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/; if offline mode doesn't work, use online mode
 
-3. Run "DataMonitor" example project to verify the setup and see readings on smart dashboard.
+3. Run "DataMonitor" example project to verify the setup and see readings on smart dashboard. Details is at https://pdocs.kauailabs.com/navx-mxp/examples/
 
 4. After (3) is done, the main effort will be to refactor "RotateToAngle" example project to get it working for CT2. We need to do the refactoring based on our motor controllers (Talon) and drive mode (i.e. arcadeDrive). Main challenge will be PID tuning. Few references that may help:
 
