@@ -21,3 +21,6 @@ Meanwhile we need to move on to learn PID loops. PID can be used in drive train 
 * Video B, with PID controlled gyro turning: https://www.youtube.com/watch?v=_mKlRbapkXo
 
 Note that the examples vary in having the drive train implementing either PIDOutput or PIDSubSystem, you may or may not need to refactor the example structure for testing; however eventually we should follow the standard pattern.
+
+**New:** Creator of the above video (team 4795) has shared with us the spreadsheet in the video! See below:
+https://github.com/team7587/Knowledge-Base/wiki/PID-Control-Simulation-Sheet
