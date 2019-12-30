@@ -6,4 +6,8 @@ Thanks to Team 4795 who has graciously (remember GP? 😃) shared with us the sp
 
 [https://drive.google.com/open?id=1v_5XblKkHFxz57p7yZ0neArS_oIwLP2-xOUoBh4AVz4](https://drive.google.com/open?id=1v_5XblKkHFxz57p7yZ0neArS_oIwLP2-xOUoBh4AVz4)
 
+For relevant variable terms (PV, MV etc) shown on the sheet, see the Wiki page's "Control loop example" section:
+
+[https://en.wikipedia.org/wiki/PID_controller](https://en.wikipedia.org/wiki/PID_controller)
+
 Enjoy!
